@@ -311,6 +311,5 @@ against HumanEval, −0.23 against MBPP. If there's a reason to keep looking, it
 
 </details>
 
-Next: [step 3, think and attention together](3-think-and-attention.md), where the seesaw
-finally breaks. And one for you: the best result in step 1 is the one lesson 8's export refuses.
+Next: [step 3, the span and the gate in one model](3-span-and-gate.md). And one for you: the best result in step 1 is the one lesson 8's export refuses.
 Find out why.

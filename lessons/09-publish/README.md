@@ -129,8 +129,8 @@ its steps, measured in lesson 6:
   at a third seed. Two seeds said HumanEval, the MBPP bar said no. Who's right?
 - **The attention** ([lesson 10](../10-attention/README.md)): the three changes I never ran, or [the gate](../10-attention/2-the-gate.md) on
   layer 0 only, step 2's best HumanEval at one seed. One seed is an anecdote.
-- **Both together** ([lesson 10, step 3](../10-attention/3-think-and-attention.md)): two models as one cleared both benchmarks at three seeds.
-  One model that does the same is still open. Distillation didn't do it. What would?
+- **Both in one model** ([lesson 10, step 3](../10-attention/3-span-and-gate.md)): the span and the gate in one
+  8M model, above both bars at every seed. Nobody's done it yet. Not me either.
 
 Change one thing at a time, and score both benchmarks every time. That's the whole method.
 

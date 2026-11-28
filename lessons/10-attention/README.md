@@ -17,7 +17,7 @@ Every number in this lesson is in the steps, with the commands that made it. So 
 |---|---|---|---|
 | [1](1-attention-experiments.md) | seven changes to the attention block: GQA, heads, a gate, RoPE base | your prediction, then the runs | about 2½ hours a run |
 | [2](2-the-gate.md) | the gate inside, with the think span, and the mistake you can see | read it, run the diagnostics | about 16 hours |
-| [3](3-think-and-attention.md) | the think span and the gate together: the seesaw, and two models as one | your prediction | about 10½ hours a seed |
+| [3](3-span-and-gate.md) | the span and the gate in one model, and the seesaw | your prediction | about 7 hours |
 
 Tests: `uv run pytest tests/test_04_attnlab.py`. The code is `theog/attnlab.py`. It swaps the
 attention after the model is built, so your `theog/model.py` stays exactly as you wrote it.
