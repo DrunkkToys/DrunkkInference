@@ -479,9 +479,8 @@ you more than reading that we did.
 </details>
 
 The same treatment for the attention, seven changes to the model itself, is
-[lesson 10](../10-attention/README.md). The span and the attention together,
-the first thing in this course to clear both benchmarks at three seeds, is
-[its step 3](../10-attention/3-think-and-attention.md).
+[lesson 10](../10-attention/README.md). The span and the gate in one
+model is [its step 3](../10-attention/3-span-and-gate.md). It doesn't clear both bars yet.
 
 The `plan` run from step 3:
 

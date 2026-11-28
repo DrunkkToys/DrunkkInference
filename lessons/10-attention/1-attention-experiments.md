@@ -146,4 +146,4 @@ uv run pytest tests/test_04_attnlab.py
 
 </details>
 
-Next: [step 2, the gate](2-the-gate.md), then [step 3](3-think-and-attention.md).
+Next: [step 2, the gate](2-the-gate.md), then [step 3](3-span-and-gate.md).
