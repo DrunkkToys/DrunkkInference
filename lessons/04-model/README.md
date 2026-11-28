@@ -54,9 +54,6 @@ inside**, is step 9, and it waits for a trained model, so you come back to it af
 |---|---|---|---|
 | [9](9-reading-attention.md) | reading the attention of a trained model | nothing: run it | `test_04_attnlab.py` |
 
-Changing the attention, the part every paper changes, is a lesson of its own:
-[lesson 10](../10-attention/README.md), after the course.
-
 Run one step's tests with:
 
 ```bash
