@@ -31,7 +31,7 @@ HumanEval (CodeGen 22/164) and 91/500 on MBPP-500 (CodeGen 87/500). Source:
 | 7 | [The /think span](lessons/07-think-span/README.md) | grounded tokens, the cost of a span in nats, and your own experiment, `psr` |
 | 8 | [Export to GGUF and Ollama](lessons/08-export/README.md) | the weight mapping, the Modelfile |
 | 9 | [Publishing](lessons/09-publish/README.md) | your model card |
-| 10 | [Changing the attention](lessons/10-attention/README.md), an extra after the course | your predictions: seven changes to the attention, the gate, then think and attention together |
+| 10 | [Changing the attention](lessons/10-attention/README.md), an extra after the course | your predictions: seven changes to the attention, the gate, then the span and the gate in one model |
 
 ## Start
 
