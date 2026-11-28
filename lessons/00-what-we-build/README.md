@@ -61,7 +61,6 @@ Hugging Face datasets ─► rows.jsonl ─► tokenizer.json ─► packed wind
 | 7 | which tokens the prompt grounds, what a think span costs, and an experiment | `theog/think.py`, `theog/cost.py` |
 | 8 | the weight mapping for GGUF, the Ollama Modelfile | `theog/export.py` |
 | 9 | your model card and release | — |
-| 10 | an extra, after the course: changes to the attention, scored like lesson 7's spans | `theog/attnlab.py` (written for you) |
 
 ## Setup
 

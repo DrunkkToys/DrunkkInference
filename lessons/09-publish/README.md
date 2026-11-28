@@ -127,13 +127,8 @@ its steps, measured in lesson 6:
 - **Better data** (lesson 2): a new cleaning rule, a tighter skeleton cap.
 - **The think span** (lesson 7): a design of your own, scored by its total cost in nats, or `psr`
   at a third seed. Two seeds said HumanEval, the MBPP bar said no. Who's right?
-- **The attention** ([lesson 10](../10-attention/README.md)): the three changes I never ran, or [the gate](../10-attention/2-the-gate.md) on
-  layer 0 only, step 2's best HumanEval at one seed. One seed is an anecdote.
-- **Both in one model** ([lesson 10, step 3](../10-attention/3-span-and-gate.md)): the span and the gate in one
-  8M model, above both bars at every seed. Nobody's done it yet. Not me either.
+- **The attention** (lesson 4): step 9 shows you where to look. Change one piece, train, score.
 
 Change one thing at a time, and score both benchmarks every time. That's the whole method.
 
-Want one more? [Lesson 10](../10-attention/README.md) changes the attention, the part every
-paper changes, and scores it the way lesson 7 scored the span. Or back to the
-[start](../../README.md).
+Back to the [start](../../README.md).
