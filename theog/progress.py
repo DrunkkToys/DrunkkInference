@@ -15,7 +15,6 @@ LESSONS = [
     ("4", "model", "tests/test_04_model.py"),
     ("5", "training + generation", "tests/test_05_train.py"),
     ("6", "evaluation", "tests/test_06_evaluate.py"),
-    ("7", "think span", "tests/test_07_think.py"),
     ("8", "export", "tests/test_08_export.py"),
 ]
 
