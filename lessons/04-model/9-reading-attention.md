@@ -47,6 +47,25 @@ Read it like this:
   their weight on the first token because the softmax has to put it somewhere. QK-norm (step 5)
   keeps the scores small, and the sink mostly goes away.
 
+Come back to this table after lesson 7, when the span designs mean something to you. Run it on
+the lesson 7 models with `--think <design>` (or just read mine). Same tool, a different question:
+does the answer actually read the span?
+
+| model | first | prompt | span | answer |
+|---|:-:|:-:|:-:|:-:|
+| none | 0.010 | 0.335 | 0.030 | 0.625 |
+| pause4 | 0.014 | 0.338 | 0.060 | 0.588 |
+| retr | 0.009 | 0.284 | 0.144 | 0.563 |
+| lat8p (stopped at step 4,000) | 0.012 | 0.361 | 0.037 | 0.590 |
+
+`retr` puts 14% of its attention on the neighbour's code, mostly taken from the prompt. So it
+didn't lose because the model ignored the neighbour. The model read it, and it helped about as
+often as it misled.
+
+`lat8p`'s 8 latent vectors get 3.7%. That's what `none`'s two empty span markers get. The swap
+test in lesson 7 said the vectors carry nothing. The attention says the same thing from the other
+side: the answer barely looks at them. Two tools, one verdict. That's when I start believing it.
+
 ## Which heads do the work?
 
 Switch off one head (zero its slice of `o`'s input), score the answers again, put it back. Do it
