@@ -213,7 +213,7 @@ exported file. The course model never had them, so for you `tensors()` covers ev
 3. LM Studio uses the Jinja `CHAT_TEMPLATE` from the file, so a message ending in `/think` opens
    the span. If it shows control tokens, you should see `<|/Think|>` at the start of the reply: the
    model closing the span itself. A model trained only on `/no_think` rows follows it with
-   `<|Answer|>` only about one time in three.
+   `<|Answer|>` only about one time in three (lesson 7, step 1).
 
 </details>
 
