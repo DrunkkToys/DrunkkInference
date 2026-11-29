@@ -58,7 +58,6 @@ Hugging Face datasets ─► rows.jsonl ─► tokenizer.json ─► packed wind
 | 4 | the transformer, in 8 steps, plus one you come back for once you have a trained model | `theog/model.py` |
 | 5 | the learning-rate schedule, the loss, the sampler, the prompt, generation | `theog/train.py`, `theog/format.py`, `theog/generate.py` |
 | 6 | answer extraction and the sandboxed test runner | `theog/generate.py`, `theog/evaluate.py` |
-| 7 | which tokens the prompt grounds, what a think span costs, and an experiment | `theog/think.py`, `theog/cost.py` |
 | 8 | the weight mapping for GGUF, the Ollama Modelfile | `theog/export.py` |
 | 9 | your model card and release | — |
 
@@ -86,7 +85,6 @@ lesson                       tests
 4  model                     to do  14 failed, 1 passed in 12.73s
 5  training + generation     to do  3 failed, 4 errors in 2.04s
 6  evaluation                to do  3 failed in 1.91s
-7  think span                to do  3 failed, 3 passed, 3 errors in 2.32s
 8  export                    to do  3 failed, 1 error in 2.20s
 ```
 

@@ -125,8 +125,6 @@ its steps, measured in lesson 6:
 - **More data** (lesson 2): the full track, or more sources. theOG used 12.
 - **A bigger model** (lesson 4): the full track is 50M. Every size you try costs a training run.
 - **Better data** (lesson 2): a new cleaning rule, a tighter skeleton cap.
-- **The think span** (lesson 7): a design of your own, scored by its total cost in nats, or `psr`
-  at a third seed. Two seeds said HumanEval, the MBPP bar said no. Who's right?
 - **The attention** (lesson 4): step 9 shows you where to look. Change one piece, train, score.
 
 Change one thing at a time, and score both benchmarks every time. That's the whole method.
