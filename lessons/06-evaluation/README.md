@@ -271,7 +271,7 @@ One rule worth remembering: with 5 discordant tasks or fewer, nothing is ever si
 to 0 gives p = 0.0625. You need at least 6 to 0 before a fair coin looks unlikely.
 
 The `only` lists are worth a look too. Train the same recipe twice with a different seed and the two
-models share far fewer passes than their totals suggest: on the two seeds of lesson 7's `none` run,
+models share far fewer passes than their totals suggest: on two seeds of the lesson 5 recipe,
 23 MBPP tasks pass both times and 61 pass only once. Which tasks a small model solves is shaky.
 Whether it solves more of them is the question the test answers.
 
@@ -302,8 +302,7 @@ Whether it solves more of them is the question the test answers.
    HumanEval/26 passes in both modes. Three epochs helped `/no_think` and did nothing for `/think`.
    The reason is in lesson 3's `sequence()`: every training row is written in `/no_think` mode, so
    the model has never seen a prompt ending in `/think`. The more it trains on one mode, the more
-   the other is a prompt it doesn't know. Lesson 7, step 1, shows what it writes instead, and the
-   rest of lesson 7 is the experiment of training that mode.
+   the other is a prompt it doesn't know.
 3. On our run most bugs are in the algorithm. Mbpp/17 asks for the perimeter of a square and gets
    `n * (n + 1) * (n + 1) // 2`. Mbpp/11 has the right name and the right loop, then reuses `char`
    as the loop variable, so `char != char` is never true and it returns `''`. The shape is right
@@ -319,5 +318,4 @@ Whether it solves more of them is the question the test answers.
 </details>
 
 
-You can score a model now. So let's ask a harder question: what if the model thinks before it
-answers? Next: [lesson 7, the /think span](../07-think-span/README.md).
+You can score a model now. Time to ship it. Next: [lesson 8, export to GGUF and Ollama](../08-export/README.md).

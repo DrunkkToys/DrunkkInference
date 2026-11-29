@@ -297,13 +297,13 @@ def sample(logits, temperature=0.2, top_k=40):
 At generation time there is no answer yet: the model reads the prompt and writes the rest. The
 prompt must be **exactly** the start of what `sequence()` built in lesson 3, down to the last
 newline. A model this small has only ever seen those exact ids, and one extra space is a prompt it
-has never seen (lesson 7 shows what that does).
+has never seen.
 
 - The same head as `sequence()`: `[USER]` + the tokens of `"\n{user.strip()} /{mode}\n"` +
   `[USER_CLOSE, ASSISTANT]`, with `mode` `"think"` or `"no_think"`.
 - `/no_think` (`think=False`): add `[THINK, THINK_CLOSE, ANSWER]`. The span is closed for the
   model, so its first token starts the answer.
-- `/think` (`think=True`): add only `[THINK]`. The model closes the span itself (lesson 7).
+- `/think` (`think=True`): add only `[THINK]`. The model closes the span itself.
 
 ```bash
 uv run pytest tests/test_05_train.py -k prompt

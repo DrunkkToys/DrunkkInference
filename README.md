@@ -28,7 +28,6 @@ HumanEval (CodeGen 22/164) and 91/500 on MBPP-500 (CodeGen 87/500). Source:
 | 4 | [The model](lessons/04-model/README.md), in 8 steps, plus step 9 after lesson 5 | RMSNorm, attention, RoPE, heads, SwiGLU, block, whole model; then reading the attention of your trained model |
 | 5 | [Training](lessons/05-training/README.md) | the LR schedule, the loss, the sampler, the prompt, generation |
 | 6 | [Evaluation](lessons/06-evaluation/README.md) | answer extraction, the sandboxed test runner |
-| 7 | [The /think span](lessons/07-think-span/README.md) | grounded tokens, the cost of a span in nats, and your own experiment, `psr` |
 | 8 | [Export to GGUF and Ollama](lessons/08-export/README.md) | the weight mapping, the Modelfile |
 | 9 | [Publishing](lessons/09-publish/README.md) | your model card |
 
